@@ -48,26 +48,27 @@ Status definitions:
 | 1.1 | Project Charter | Completed | 2027-01-01 | TBD | Project Charter v0.2 established |
 | 1.2 | WBS & Estimation | Completed | 2027-01-01 | TBD | WBS v0.1 and initial effort estimation established |
 | 1.3 | Project Schedule | Partially Completed | 2027-01-01 | TBD | Progress Tracker v0.1 created; detailed baseline mapping remains |
-| 2.1 | Development Environment | Partially Completed | 2027-01-01 | TBD | Codespaces, Python 3.12, Node.js 22 and npm validated; Docker capability pending |
+| 2.1 | Development Environment | Completed | 2027-01-01 | TBD | Python 3.12, Node.js 22, Docker Engine 29.10.2 and Docker Compose v2.40.3 successfully validated; Docker-in-Docker configuration committed as 59da6d1 |
 | 2.2 | Repository & Project Structure | Partially Completed | 2027-01-01 | TBD | Repository structure, Git workflow and project documentation established; coding conventions remain |
-| 2.3 | Architecture PoC | Not Started | - | - | Pending environment capability check and architecture design |
+| 2.3 | Architecture PoC | Not Started | - | - | Architecture PoC design and implementation not yet started |
 | 2.4 | Data Model | Not Started | - | - | Core entity and organizational data model not yet designed |
 | 2.5 | Authentication & RBAC | Not Started | - | - | Implementation not started |
 
-### Day 1–2 Delivery Summary
+### Day 1 Delivery Summary
 
-- Day 1 — Project Governance: Initial governance documents and project baseline established.
-- Day 2 — Environment Setup: Basic cloud development environment successfully validated.
-- The project is ready to proceed toward Architecture PoC, subject to the remaining environment capability check.
+- Project Governance: Initial governance documents and project baseline established.
+- Basic Environment Setup: Codespaces, Python 3.12 and Node.js 22 successfully validated.
+- Container Environment Setup: Docker-in-Docker, Docker Engine and Docker Compose successfully configured and validated, including a successful hello-world container execution.
+- Repository Workflow: Initial GitHub repository setup and synchronization workflow established.
 
-Day labels represent actual execution days and are not equivalent to planned WBS durations.
+Day labels represent actual calendar days of project execution and are not equivalent to planned WBS durations.
 
 ## 5. Initial Effort Baseline Mapping
 
 | Work Package Group | Original Estimate | Current Assessment |
 |---|---:|---|
 | Project Management | 8–12 hours | Main governance deliverables established; detailed schedule mapping remains |
-| Environment & Repository | 5–8 hours | Basic environment and repository workflow established; Docker and coding conventions pending |
+| Environment & Repository | 5–8 hours | Basic environment, Docker Engine, Docker Compose and repository workflow established; coding conventions remain |
 | Architecture & Data Model | 8–12 hours | Not started |
 | Frontend & Backend Foundation | 10–15 hours | Not started |
 | Organization & RBAC | 8–12 hours | Not started |
@@ -83,7 +84,7 @@ Actual effort for Day 1–2 has not yet been reliably recorded and will not be r
 | Date | Milestone / Task | Planned Completion | Actual Completion | Variance | Explanation |
 |---|---|---|---|---|---|
 | 2027-01-01 | Project Governance baseline | To be mapped to WBS | 2027-01-01 | Pending | Initial governance documents established |
-| 2027-01-01 | Basic Development Environment | To be mapped to WBS | 2027-01-01 | Pending | Codespaces and Dev Container successfully validated |
+| 2027-01-01 | Development Environment Setup | To be mapped to WBS | 2027-01-01 | Pending | Python, Node.js, Docker Engine and Docker Compose successfully validated; hello-world container execution passed |
 
 Variance calculation:
 
@@ -124,7 +125,7 @@ Original milestone targets remain unchanged.
 | ID | Item | Status |
 |---|---|---|
 | PT-001 | Map completed Day 1–2 activities to WBS baseline tasks | In Progress |
-| PT-002 | Confirm Docker Engine and Docker Compose capability | Pending |
+| PT-002 | Confirm Docker Engine and Docker Compose capability | Completed |
 | PT-003 | Establish detailed Architecture PoC milestones | Pending |
 | PT-004 | Record actual effort for future tasks | Ongoing |
 | PT-005 | Define initial coding conventions | Pending |
@@ -145,8 +146,8 @@ The WBS baseline should only be revised through an explicit scope or schedule ch
 
 Project Governance and basic Development Environment Setup are substantially complete.
 
-WBS work packages 1.1 and 1.2 are completed. Work packages 1.3, 2.1 and 2.2 are partially completed.
+WBS work packages 1.1, 1.2 and 2.1 are completed. Work packages 1.3 and 2.2 are partially completed.
 
-The project is preparing to enter Architecture PoC. Docker Engine / Compose capability, detailed schedule mapping and coding conventions remain outstanding.
+The project is preparing to enter Architecture PoC. Detailed schedule mapping and coding conventions remain outstanding.
 
 No confirmed schedule buffer has been claimed at this stage.
