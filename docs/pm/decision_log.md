@@ -82,3 +82,16 @@ Docker Desktop will not be installed or used on the work computer.
 - Docker Compose should be executable in Codespaces.
 - Local development should follow the same configuration where possible.
 - Only synthetic data will be used.
+
+## DEC-005 — Profit Center Mapping Strategy
+
+- Date: 2027-01-02
+- Status: Confirmed
+
+### Decision
+Adopt automatic, effective-dated Store-to-Profit Center mapping as the default mechanism. Resolve mapping based on Business Date and preserve the resolved Profit Center as a transaction snapshot at creation time.
+
+Authorized financial users may perform controlled overrides or corrections, subject to business validation and audit traceability.
+
+### Scope
+Initial PoC implements automatic mapping and transaction-level snapshot preservation. Advanced override, approval and historical correction workflows are deferred.
