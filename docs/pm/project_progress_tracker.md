@@ -49,9 +49,9 @@ Status definitions:
 | 1.2 | WBS & Estimation | Completed | 2027-01-01 | TBD | WBS v0.1 and initial effort estimation established |
 | 1.3 | Project Schedule | Partially Completed | 2027-01-01 | TBD | Progress Tracker v0.1 created; detailed baseline mapping remains |
 | 2.1 | Development Environment | Completed | 2027-01-01 | TBD | Python 3.12, Node.js 22, Docker Engine 29.10.2 and Docker Compose v2.40.3 successfully validated; Docker-in-Docker configuration committed as 59da6d1 |
-| 2.2 | Repository & Project Structure | Partially Completed | 2027-01-01 | TBD | Repository structure, Git workflow and project documentation established; coding conventions remain |
-| 2.3 | Architecture PoC | Not Started | - | - | Architecture PoC design and implementation not yet started |
-| 2.4 | Data Model | Not Started | - | - | Core entity and organizational data model not yet designed |
+| 2.2 | Repository & Project Structure | Partially Completed | 2027-01-02 | TBD | Repository structure, Git workflow, project documentation, backend project configuration and initial application skeleton established; coding conventions remain |
+| 2.3 | Architecture PoC | In Progress | - | - | Initial FastAPI vertical slice implemented and accepted: health endpoint, automated test, Uvicorn runtime, Codespaces HTTP access and Swagger documentation; PostgreSQL integration and data persistence remain |
+| 2.4 | Data Model | Partially Completed | 2027-01-02 | TBD | Seven core entities, organizational relationships, effective-dated mappings, snapshot strategy and key physical database constraints designed; PostgreSQL schema and migrations remain |
 | 2.5 | Authentication & RBAC | Not Started | - | - | Implementation not started |
 
 ### Day 1 Delivery Summary
@@ -63,14 +63,26 @@ Status definitions:
 
 Day labels represent actual calendar days of project execution and are not equivalent to planned WBS durations.
 
+### Day 2 Delivery Summary
+
+- Business Rule & Data Model Design: Defined the organizational structure, Store–Profit Center effective-dated mapping, transaction snapshots, historical data handling principles and initial seven-entity logical data model.
+- Backend Environment: Initialized the Python backend project using Python 3.12, uv, SQLAlchemy, Alembic and FastAPI dependencies.
+- Initial Backend Implementation: Created the FastAPI application entry point and health endpoint.
+- Automated Quality Validation: Pytest passed (1 test); Ruff static checks passed.
+- Runtime Validation: Uvicorn started successfully; Codespaces HTTP access to `/health` returned HTTP 200; Swagger UI at `/docs` loaded successfully.
+- Version Control: Changes committed and pushed successfully in commit `c641bbe`.
+
+PostgreSQL integration, database schema implementation and persistent business transaction
+processing remain outstanding.
+
 ## 5. Initial Effort Baseline Mapping
 
 | Work Package Group | Original Estimate | Current Assessment |
 |---|---:|---|
 | Project Management | 8–12 hours | Main governance deliverables established; detailed schedule mapping remains |
 | Environment & Repository | 5–8 hours | Basic environment, Docker Engine, Docker Compose and repository workflow established; coding conventions remain |
-| Architecture & Data Model | 8–12 hours | Not started |
-| Frontend & Backend Foundation | 10–15 hours | Not started |
+| Architecture & Data Model | 8–12 hours | Initial logical data model and business constraints designed; physical database implementation remains |
+| Frontend & Backend Foundation | 10–15 hours | Initial FastAPI application, health endpoint and automated test established; frontend and database integration remain |
 | Organization & RBAC | 8–12 hours | Not started |
 | Core Business & Finance Flow | 18–25 hours | Not started |
 | Month-end & Audit | 8–12 hours | Not started |
@@ -85,6 +97,7 @@ Actual effort for Day 1–2 has not yet been reliably recorded and will not be r
 |---|---|---|---|---|---|
 | 2027-01-01 | Project Governance baseline | To be mapped to WBS | 2027-01-01 | Pending | Initial governance documents established |
 | 2027-01-01 | Development Environment Setup | To be mapped to WBS | 2027-01-01 | Pending | Python, Node.js, Docker Engine and Docker Compose successfully validated; hello-world container execution passed |
+| 2027-01-02 | Initial FastAPI Vertical Slice | To be mapped to WBS | 2027-01-02 | Pending | Health API, automated test, Uvicorn runtime, HTTP endpoint and Swagger UI successfully validated |
 
 Variance calculation:
 
@@ -129,6 +142,8 @@ Original milestone targets remain unchanged.
 | PT-003 | Establish detailed Architecture PoC milestones | Pending |
 | PT-004 | Record actual effort for future tasks | Ongoing |
 | PT-005 | Define initial coding conventions | Pending |
+| PT-006 | Complete PostgreSQL integration and validate database connectivity | Pending |
+| PT-007 | Implement physical database schema and initial migrations | Pending |
 
 ## 10. Review and Update Frequency
 
@@ -142,12 +157,14 @@ The WBS baseline should only be revised through an explicit scope or schedule ch
 
 ---
 
-**Current Status as of 2027-01-01**
+**Current Status as of 2027-01-02**
 
-Project Governance and basic Development Environment Setup are substantially complete.
+Project Governance and Development Environment Setup are substantially complete.
 
-WBS work packages 1.1, 1.2 and 2.1 are completed. Work packages 1.3 and 2.2 are partially completed.
+The initial FastAPI vertical slice has been implemented, tested and accepted.
 
-The project is preparing to enter Architecture PoC. Detailed schedule mapping and coding conventions remain outstanding.
+WBS 2.3 Architecture PoC is in progress. WBS 2.4 Data Model is partially completed, with logical design established and physical implementation outstanding.
+
+WBS 2.2 Repository & Project Structure remains partially completed.
 
 No confirmed schedule buffer has been claimed at this stage.
